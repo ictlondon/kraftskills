@@ -1,0 +1,71 @@
+{
+  "_comment": "Shared hook registration — copied into every managed project so Claude Code sessions log through the central agentic-system pipeline. Hook commands MUST use absolute paths to /opt/ict/agentic-system/hooks/ — satellite projects have no hooks/ directory of their own, so $CLAUDE_PROJECT_DIR-relative paths silently break there. Per-host overrides (e.g. a Windows laptop) belong in .claude/settings.local.json, which is gitignored.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"/opt/ict/agentic-system/hooks/obsidian-session-log.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"/opt/ict/agentic-system/hooks/obsidian-session-log.py\"",
+            "timeout": 8
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"/opt/ict/agentic-system/orchestration/kio_gate.py\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/opt/ict/agentic-system/hooks/user-prompt-router.js\"",
+            "timeout": 8
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/opt/ict/agentic-system/hooks/pre-tool-check.js\"",
+            "timeout": 2
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|Bash|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/opt/ict/agentic-system/hooks/post-tool-save.js\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,2 +1,6 @@
 node_modules/
 .DS_Store
+
+# Shared Claude Code hook registration (agentic-system pipeline).
+.claude/*
+!.claude/settings.json

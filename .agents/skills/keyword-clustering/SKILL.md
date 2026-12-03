@@ -83,3 +83,7 @@ For each cluster, include a recommended page brief:
 - Do not rely on lexical similarity alone. SERP intent wins.
 - Do not replace tags broadly without explicit confirmation.
 - If existing URL data is missing, label target pages as proposed.
+
+## If a save is refused
+
+Saving with `update_project_context` or `create_on_demand_content` needs an Owner, Agency Admin or SEO Manager role and, over MCP, AI agent editing in the workspace's plan. If a save is refused, do not retry it. Finish the work, tell the user in one line that it was not saved and why, and give them the exact text to paste into the project's Context settings page in Kraft Agency.

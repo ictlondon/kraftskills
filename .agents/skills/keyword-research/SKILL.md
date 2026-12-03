@@ -77,3 +77,7 @@ End with next actions, including whether to run keyword clustering, create a con
 - Do not invent metrics. If Kraft Agency does not return a value, write `unknown`.
 - Do not call `save_keywords` without explicit confirmation.
 - Prefer business-fit and intent-fit over chasing the largest volume term.
+
+## If a save is refused
+
+Saving with `update_project_context` or `create_on_demand_content` needs an Owner, Agency Admin or SEO Manager role and, over MCP, AI agent editing in the workspace's plan. If a save is refused, do not retry it. Finish the work, tell the user in one line that it was not saved and why, and give them the exact text to paste into the project's Context settings page in Kraft Agency.

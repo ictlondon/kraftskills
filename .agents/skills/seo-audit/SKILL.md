@@ -70,3 +70,7 @@ Use `template.html` next to this file. Fill in content; keep the CSS and structu
 - Missing backlink or ranking data means "no recorded data", not a penalty; say so rather than dramatizing it.
 - Favor keywords the site can win now: specific intent, low difficulty. Do not list head terms a new site cannot rank for yet.
 - Separate what the tools reported from what you verified yourself, and note both in the method footer.
+
+## If a save is refused
+
+Saving with `update_project_context` or `create_on_demand_content` needs an Owner, Agency Admin or SEO Manager role and, over MCP, AI agent editing in the workspace's plan. If a save is refused, do not retry it. Finish the work, tell the user in one line that it was not saved and why, and give them the exact text to paste into the project's Context settings page in Kraft Agency.

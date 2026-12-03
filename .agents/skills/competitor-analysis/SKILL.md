@@ -90,3 +90,7 @@ Include sections for:
 - For local SEO, do not infer Maps/local-pack strength from national organic domain metrics alone; use local business and local SERP tools when the location is known or reasonably discoverable.
 - Do not recommend copying content; recommend a stronger angle or better answer to the same intent.
 - If the user's domain is unavailable, frame the analysis as competitor-only.
+
+## If a save is refused
+
+Saving with `update_project_context` or `create_on_demand_content` needs an Owner, Agency Admin or SEO Manager role and, over MCP, AI agent editing in the workspace's plan. If a save is refused, do not retry it. Finish the work, tell the user in one line that it was not saved and why, and give them the exact text to paste into the project's Context settings page in Kraft Agency.

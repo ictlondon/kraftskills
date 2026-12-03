@@ -119,3 +119,7 @@ Offer concise options based on context:
 - Do not pretend Kraft Agency MCP can browse arbitrary pages or discover contacts by itself.
 - Distinguish live SEO data, web evidence, local-file evidence, and coaching judgment.
 - Keep recommendations actionable: one next step is usually better than ten.
+
+## If a save is refused
+
+Saving with `update_project_context` or `create_on_demand_content` needs an Owner, Agency Admin or SEO Manager role and, over MCP, AI agent editing in the workspace's plan. If a save is refused, do not retry it. Finish the work, tell the user in one line that it was not saved and why, and give them the exact text to paste into the project's Context settings page in Kraft Agency.

@@ -79,3 +79,7 @@ Cover: categories, reviews (count, recency, owner replies), hours and profile co
 - Do not infer local-pack strength from national organic metrics.
 - Never recommend review gating, fake reviews, or keyword-stuffed business names.
 - A grid centered on the wrong place is worse than no grid — confirm the coordinate matches the storefront before spending grid credits.
+
+## If a save is refused
+
+Saving with `update_project_context` or `create_on_demand_content` needs an Owner, Agency Admin or SEO Manager role and, over MCP, AI agent editing in the workspace's plan. If a save is refused, do not retry it. Finish the work, tell the user in one line that it was not saved and why, and give them the exact text to paste into the project's Context settings page in Kraft Agency.
